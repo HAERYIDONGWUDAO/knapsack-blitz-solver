@@ -1,5 +1,15 @@
+# 0/1 Knapsack Blitz: Fastest Solver Wins
+
 Platform: make.fun
 Competition: 0/1 Knapsack Blitz: Fastest Solver Wins
 Link: https://make.fun/bounty/u-hamsyh-0-1-knapsack-blitz-fastest-solver-wins-ccf0b313
 
-Exact solver picking per case: all-fit sum, meet-in-the-middle (n<=30), capacity DP or value DP (cheaper dimension), per-weight top-k compression. Reads /input/<id>.in writes /output/<id>.out (stdin fallback). Brute-force verified on 60 random small cases; perf local: 20x(n100,W650) 0.21s, n20000/W60 0.10s, n150/W8000 0.25s, MITM30 0.10s.
+[![make.fun](https://make.fun/badge/u-hamsyh-0-1-knapsack-blitz-fastest-solver-wins-ccf0b313.svg)](https://make.fun/bounty/u-hamsyh-0-1-knapsack-blitz-fastest-solver-wins-ccf0b313?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-0-1-knapsack-blitz-fastest-solver-wins-ccf0b313)
+[![rank](https://make.fun/badge/u-hamsyh-0-1-knapsack-blitz-fastest-solver-wins-ccf0b313/HAERYIDONGWUDAO/knapsack-blitz-solver/rank.svg)](https://make.fun/bounty/u-hamsyh-0-1-knapsack-blitz-fastest-solver-wins-ccf0b313/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-0-1-knapsack-blitz-fastest-solver-wins-ccf0b313)
+[![reward](https://make.fun/badge/u-hamsyh-0-1-knapsack-blitz-fastest-solver-wins-ccf0b313/HAERYIDONGWUDAO/knapsack-blitz-solver/reward.svg)](https://make.fun/bounty/u-hamsyh-0-1-knapsack-blitz-fastest-solver-wins-ccf0b313?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-0-1-knapsack-blitz-fastest-solver-wins-ccf0b313)
+
+Entry program for the make.fun bounty above. Run it with:
+
+```sh
+python3 main.py
+```
