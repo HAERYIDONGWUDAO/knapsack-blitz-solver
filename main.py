@@ -1,3 +1,11 @@
+"""0/1 Knapsack Blitz solver.
+
+Revision: document the strategy selection up front. Each case picks
+the cheapest exact method for its shape: take-everything when all
+items fit, meet-in-the-middle for n<=30, otherwise capacity DP or
+value DP, whichever dimension is smaller. Exactness is never traded
+for speed; the choice only changes which table is built.
+"""
 import os,sys
 from bisect import bisect_right
 
